@@ -10,7 +10,6 @@ Real problems from running IT for my own business and for a community nonprofit 
 | 4 | ["Only one page looks wrong" — finding a hidden override](04-hidden-per-page-override.md) | Systematic troubleshooting, ruling out caching |
 | 5 | [A "random" feature that wasn't random](05-database-random-ordering-bug.md) | SQL, debugging assumptions, testing a fix |
 | 6 | [Cleaning up a site flagged as low quality](06-site-content-and-trust-cleanup.md) | Auditing, change control, recoverable changes |
-
 | 7 | [Supplier feed validation and catalog change control](07-supplier-feed-and-catalog-review.md) | Python, FastAPI, data validation, WooCommerce, release safety |
 | 8 | [Hourly inventory mirror with safe deletion](08-hourly-inventory-mirror.md) | Google Apps Script, Sheets, REST APIs, pagination, monitoring |
 | 9 | [Website-to-help-desk workflow without a new subscription](09-low-cost-customer-support.md) | Google Forms, Sheets, Gmail, UX, end-to-end testing |
